@@ -32,18 +32,10 @@ Train, validation, and test scores are aligned for both models — no over-fitti
 
 ```
 notebooks/
-  Core_Pipeline.ipynb     ← the main notebook (use this)
-  Final_text_model.ipynb  ┐
-  Final_image_model.ipynb │  original Keras notebooks,
-  Ensemble_model.ipynb    │  kept for reference
-  Perfect_model_texts.ipynb
-  Audio_text_image.ipynb  │
-  Testing_custom_input.ipynb ┘
-src/                      PyTorch training scripts (run from any folder)
+  Core_Pipeline.ipynb     ← the project: trains, evaluates, and runs inference for all three modalities
 data/                     twitter.csv, cyberbullying_tweets.csv, images_dataset/, images/, audios/
 models/                   trained weights (Git LFS): text_bilstm.pt, image_vgg16.pt, text_vocab.json
 outputs/                  generated figures (confusion matrices, training curves)
-docs/                     research paper and algorithm notes
 ```
 
 ## Setup
@@ -60,13 +52,6 @@ pip install -r requirements.txt
 ## Usage
 
 Open `notebooks/Core_Pipeline.ipynb` in Jupyter and run it top to bottom. It asks how many epochs to train (early stopping ends training automatically once it stops improving), then trains the text and image models, shows metrics and charts, and lets you test on your own text / image / audio.
-
-The standalone scripts train a single model on the GPU:
-
-```bash
-python src/train_text_torch.py      # text Bi-LSTM
-python src/train_image_torch.py     # image VGG16
-```
 
 ## Datasets
 
