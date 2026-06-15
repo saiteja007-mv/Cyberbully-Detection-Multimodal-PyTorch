@@ -20,6 +20,38 @@ This is the **updated v2** of the original project ([v1 repo](https://github.com
 
 Train, validation, and test scores are aligned for both models — no over-fitting.
 
+## Visualizations
+
+**Dataset — the 6 text classes are balanced**
+
+<p align="center"><img src="outputs/text_class_distribution.png" width="55%"></p>
+
+### Text model (Bi-LSTM)
+
+<table>
+<tr>
+<td width="50%"><img src="outputs/text_training_curves.png" width="100%"></td>
+<td width="50%"><img src="outputs/text_confusion.png" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><em>Training history — train &amp; validation stay together (early stopping)</em></td>
+<td align="center"><em>Confusion matrix</em></td>
+</tr>
+</table>
+
+### Image model (VGG16)
+
+<table>
+<tr>
+<td width="50%"><img src="outputs/image_training_curves.png" width="100%"></td>
+<td width="50%"><img src="outputs/image_confusion.png" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><em>Training history</em></td>
+<td align="center"><em>Confusion matrix — ~0.96 test after the stratified re-split</em></td>
+</tr>
+</table>
+
 ## What's new in v2
 
 - **PyTorch + GPU** — the original Keras code cannot use the GPU on native Windows (TensorFlow ≥ 2.11 has no Windows GPU support). The PyTorch port runs on the GPU (verified on an RTX 5070 Ti, CUDA 12.8 / bf16).
