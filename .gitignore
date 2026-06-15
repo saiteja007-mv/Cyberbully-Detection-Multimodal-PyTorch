@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Temp / scratch
+temp.wav
+*.tmp
+*_build_*.py
+_patch.py
+
+# OS
+.DS_Store
+Thumbs.db

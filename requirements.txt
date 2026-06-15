@@ -1,0 +1,25 @@
+# Core
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+
+# Text
+nltk
+
+# Image / plotting
+pillow
+matplotlib
+seaborn
+
+# Audio (needs ffmpeg on PATH; recognize_google needs internet)
+SpeechRecognition
+pydub
+
+# Notebook
+jupyter
+nbformat
+
+# GPU note: for an NVIDIA GPU install a matching CUDA build of torch, e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
